@@ -28,3 +28,15 @@ This repository contains my daily learning and practical activities during my 30
 
 ## Author
 Sreya Krishna
+
+## Setup Instructions
+1. Install Git and Python.
+2. Clone this repository from GitHub.
+3. Open the project folder in Visual Studio Code.
+4. Run the Python program using:
+   python greeting.py
+
+## Usage
+1. Run the greeting.py file.
+2. Enter your name when prompted.
+3. The program displays a welcome message.
